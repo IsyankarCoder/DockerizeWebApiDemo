@@ -1,0 +1,6 @@
+@DockerizeWebApiDemo_HostAddress = http://localhost:5031
+
+GET {{DockerizeWebApiDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
